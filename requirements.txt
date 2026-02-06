@@ -1,0 +1,31 @@
+# Backend Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+python-multipart
+
+# Database
+supabase
+
+# AI/LLM
+groq
+
+# HTTP Client
+httpx
+requests
+
+# Email validation
+email-validator
+
+# Frontend Dependencies (if using Python tools)
+# These are typically installed via npm, but listed here for reference
+# Next.js, React, etc. are installed via package.json
+
+# Development Dependencies
+pytest
+pytest-asyncio
+black
+flake8
+mypy
